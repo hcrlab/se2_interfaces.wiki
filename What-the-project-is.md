@@ -23,7 +23,7 @@ Upon a mousedown even (the user presses the mouse down) the position of the end 
       
 ## Speech
   ### Cardinal directions (arrows)
-The user can give one of the following commands "left", "right", "up", "down", or "stop". When one of the directional commands is given, the end effector begins moving in that direction, and will continue to do so until another command is given. In order to successfully achieve the goal pose, the end effector must be stopped on top of the goal pose. 
+The user can give one of the following commands "left", "right", "up", "down", "clockwise", "counterclockwise" or "stop". When one of the directional commands is given, the end effector begins moving in that direction, and will continue to do so until another command is given. In order to successfully achieve the goal pose, the end effector must be stopped on top of the goal pose. 
   ### Trajectory arrows
 The end effector is surrounded by arrows that point away from it in all directions. Each arrow has a number associated with it, and for the user to move the end effector in the direction that the arrow points, the end user says the number associated with that arrow. When this happens, the end effector begins moving in the direction that the arrows points, and will continue to do so until the user issues the "stop" command, at which point the end effector will stop moving. In order to successfully achieve the goal pose, the end effector must be stopped on top of the goal pose.
   ### Grid
