@@ -22,10 +22,10 @@ As the name suggest, `addGrid` adds a grid to the work space that will cover par
 All 3 speech files use annyang to pick up on individual words spoken by the user and respond accordingly. A list of commands is added to annyang to listen for, and when a command is heard, a corresponding function is called. 
 
 ### [cardinalSpeech](https://github.com/hcrlab/se2_interfaces/blob/master/scripts/cardinalSpeech.js)
-
+cardinalSpeech listens for the commands "up", "down", "left", "right", "clockwise", "counterclockwise", and "stop". When one of the directional commands is given, the ee will begin moving in that direction, and will continue to do so until a different command is given. If the stop command is given, the ee will stop moving. Boundaries prevent the ee from going outside of the canvas. 
 
 ### [trajSpeech](https://github.com/hcrlab/se2_interfaces/blob/master/scripts/trajSpeech.js)
-
+trajSpeech (trajectory speech) listens for the numbers between 1 and 9 ("one", "two", ... "nine") and stop. When a number is selected, the ee will begin moving in the direction of that arrow, and will continue to do so until another command is given. If the stop command is given, the ee will stop moving. Boundaries prevent the ee from going outside of the canvas. 
 
 ### [gridSpeech](https://github.com/hcrlab/se2_interfaces/blob/master/scripts/gridSpeech.js)
-
+gridSpeech listens for the number between 1 and 9 ("one", "two", ... "nine"). When a number is selected, it will trigger the click event on the DOM element that has that number as its id. This can be used to select both grid cells as well as pie slices. 
