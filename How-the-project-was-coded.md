@@ -19,8 +19,13 @@ As the name suggest, `addGrid` adds a grid to the work space that will cover par
 `addPie` is similar to `addGrid`, except that it is used to select the orientation of the ee instead of the position. This function is also recursive, and has a base case of the pie/slices being small enough such that the user can correctly select an orientation within the acceptable threshold.  
 
 ## Speech
+All 3 speech files use annyang to pick up on individual words spoken by the user and respond accordingly. A list of commands is added to annyang to listen for, and when a command is heard, a corresponding function is called. 
+
 ### [cardinalSpeech](https://github.com/hcrlab/se2_interfaces/blob/master/scripts/cardinalSpeech.js)
+
 
 ### [trajSpeech](https://github.com/hcrlab/se2_interfaces/blob/master/scripts/trajSpeech.js)
 
+
 ### [gridSpeech](https://github.com/hcrlab/se2_interfaces/blob/master/scripts/gridSpeech.js)
+
